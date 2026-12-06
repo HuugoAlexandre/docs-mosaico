@@ -18,6 +18,29 @@ const config = {
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
+  markdown: {
+    mermaid: true,
+  },
+  themes: ['@docusaurus/theme-mermaid'],
+  plugins: [
+    function fixMermaidD3Transition() {
+      return {
+        name: 'fix-mermaid-d3-transition',
+        configureWebpack() {
+          return {
+            module: {
+              rules: [
+                {
+                  test: /node_modules[\\/]d3[\\/]dist[\\/]d3\.mjs$/,
+                  sideEffects: true,
+                },
+              ],
+            },
+          };
+        },
+      };
+    },
+  ],
 
   // Set the production url of your site here
   url: 'https://HuugoAlexandre.github.io',

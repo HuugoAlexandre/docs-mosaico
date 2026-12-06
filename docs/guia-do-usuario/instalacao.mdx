@@ -1,0 +1,44 @@
+---
+sidebar_position: 1
+title: Instalação
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+Siga os passos abaixo para executar o **Mosaico** localmente de acordo com o seu sistema operacional.
+
+:::warning[Atenção]
+Certifique-se de que o Node.js 20 ou superior e o Git estão instalados antes de iniciar o servidor local.
+:::
+
+<Tabs groupId="sistema-operacional">
+  <TabItem value="windows" label="Windows" default>
+
+```powershell title="PowerShell" {2}
+git clone https://github.com/ifal-extensao/app.git
+cd app
+npm install
+npm run dev
+```
+
+  </TabItem>
+  <TabItem value="linux" label="Linux (Ubuntu)">
+
+```bash title="Terminal" {2}
+git clone https://github.com/ifal-extensao/app.git
+cd app
+npm install
+npm run dev
+```
+
+  </TabItem>
+</Tabs>
+
+:::tip[Dica]
+Após iniciar o servidor, abra o navegador no endereço exibido no terminal (geralmente `http://localhost:3000`).
+:::
+
+Depois de concluir a instalação, avance para os [Primeiros Passos](./primeiros-passos.md).
