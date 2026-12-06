@@ -23,7 +23,7 @@ Esta página descreve as principais entidades conceituais usadas na organizaçã
 - Um **Jogo** pode estar associado a diversas **Sessões** ao longo do uso da plataforma.
 
 :::info[Evolução do modelo]
-Os atributos acima representam a estrutura base da documentação e podem ser expandidos conforme novos jogos e recursos de acessibilidade forem adicionados ao Mosaico.
+Os atributos acima representam a estrutura base da documentação e podem ser expandidos conforme novos jogos e recursos de acessibilidade forem adicionados ao Mosaico. O projeto completo é bem mais robusto do que essa versão apresentada atualmente.
 :::
 
 Volte para a [Visão Geral da Arquitetura](./visao-geral.md) ou retorne à [página inicial da documentação](../intro.mdx).

@@ -4,27 +4,52 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+/* Paleta inspirada na identidade visual do Mosaico (#1cb0f6 / #0072a7) */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #1cb0f6;
+  --ifm-color-primary-dark: #09a1eb;
+  --ifm-color-primary-darker: #0998de;
+  --ifm-color-primary-darkest: #0072a7;
+  --ifm-color-primary-light: #35baf8;
+  --ifm-color-primary-lighter: #44bff9;
+  --ifm-color-primary-lightest: #8ed8fb;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-button-border-radius: 14px;
+  --ifm-card-border-radius: 16px;
+  --docusaurus-highlighted-code-line-bg: rgba(28, 176, 246, 0.14);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* Paleta ajustada para manter alto contraste no modo escuro */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #45c3ff;
+  --ifm-color-primary-dark: #25b8ff;
+  --ifm-color-primary-darker: #15b2ff;
+  --ifm-color-primary-darkest: #0095de;
+  --ifm-color-primary-light: #65ceff;
+  --ifm-color-primary-lighter: #75d3ff;
+  --ifm-color-primary-lightest: #a5e2ff;
+  --docusaurus-highlighted-code-line-bg: rgba(69, 195, 255, 0.2);
+}
+
+.hero--primary {
+  --ifm-hero-background-color: #1cb0f6;
+  --ifm-hero-text-color: #ffffff;
+}
+
+[data-theme='dark'] .hero--primary {
+  --ifm-hero-background-color: #0072a7;
+  --ifm-hero-text-color: #ffffff;
+}
+
+.hero--primary .button--secondary {
+  background-color: #ffffff;
+  color: #0072a7;
+  border: 1px solid #e5e5e5;
+  border-bottom: 4px solid #e5e5e5;
+  font-weight: 700;
+}
+
+.hero--primary .button--secondary:hover {
+  background-color: #ddf4ff;
+  color: #0072a7;
 }

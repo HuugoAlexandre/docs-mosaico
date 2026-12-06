@@ -4,32 +4,33 @@ import styles from './styles.module.css';
 
 const FeatureList = [
   {
-    title: 'Easy to Use',
-    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
+    title: 'Jogos Educativos e Cognitivos',
+    Svg: require('@site/static/img/mosaico-jogos.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        Catálogo com Quiz, Quebra-Cabeça, Palavras Cruzadas, Caça-Palavras,
+        Liga-Pontos, Memória e Sequência, organizados por nível de dificuldade.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
-    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
+    title: 'Acessibilidade e Preferências Visuais',
+    Svg: require('@site/static/img/mosaico-acessibilidade.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        Personalização sensorial com seis cores de fundo em tons suaves,
+        ajuste de tamanho de texto, modo de alto contraste e níveis adaptativos
+        de suporte.
       </>
     ),
   },
   {
-    title: 'Powered by React',
-    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
+    title: 'Painel do Aluno e Atividades',
+    Svg: require('@site/static/img/mosaico-painel.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        Acompanhamento de atividades pendentes atribuídas por educadores,
+        atalhos para os jogos mais acessados e escolha de avatares.
       </>
     ),
   },
