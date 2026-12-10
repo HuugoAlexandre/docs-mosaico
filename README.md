@@ -19,7 +19,7 @@ O **Mosaico** é uma plataforma web com atividades e jogos educativos voltada pa
 
 ### Stack principal da aplicação
 
-A aplicação principal (`ifal-extensao/app`) é desenvolvida com **Next.js** (App Router), **React**, **TypeScript**, **Tailwind CSS**, **Prisma ORM** com **PostgreSQL**, **Better Auth** e **Phaser**.
+A aplicação principal é desenvolvida com **Next.js** (App Router), **React**, **TypeScript**, **Tailwind CSS**, **Prisma ORM** com **PostgreSQL**, **Better Auth** e **Phaser**.
 
 ---
 
@@ -121,12 +121,6 @@ docs-mosaico/
 A publicação da documentação é automatizada via **GitHub Actions** no workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). A cada `push` na branch `main`, o pipeline executa `npm ci`, realiza o build estático com `npm run build` e publica o artefato gerado diretamente no **GitHub Pages**.
 
 ---
-
-## Links úteis e autoria
-
-- **Documentação online:** https://HuugoAlexandre.github.io/docs-mosaico/
-- **Repositório da documentação:** https://github.com/HuugoAlexandre/docs-mosaico
-- **Repositório da aplicação Mosaico:** https://github.com/ifal-extensao/app
 
 **Autores:**
 
